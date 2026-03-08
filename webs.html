@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudySync</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(to right,#eaf3ff,#ffffff);
+color:#333;
+}
+
+header{
+background:#2563eb;
+color:white;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin:0 12px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:60px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h1,h2{
+margin-bottom:15px;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:45px;
+color:#2563eb;
+}
+
+.hero p{
+font-size:18px;
+margin-top:10px;
+}
+
+.btn{
+background:#2563eb;
+color:white;
+padding:10px 20px;
+border:none;
+margin-top:15px;
+cursor:pointer;
+border-radius:6px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+footer{
+background:#2563eb;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+.quiz-box{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+max-width:400px;
+margin:auto;
+text-align:center;
+}
+
+input,select{
+padding:8px;
+margin:8px;
+width:80%;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>StudySync</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#resources">Resources</a></li>
+<li><a href="#mock">Mock Test</a></li>
+<li><a href="#performance">Performance</a></li>
+<li><a href="#group">Group Study</a></li>
+<li><a href="#contact">Team</a></li>
+</ul>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h1>StudySync</h1>
+<p>Your Smart Study Companion</p>
+<p>Helping students organize study plans, practice questions, and collaborate with friends.</p>
+<button class="btn">Start Studying</button>
+</section>
+
+<section id="about">
+<h2>About the Project</h2>
+
+<p>Many students feel overwhelmed with study materials and struggle to decide where to begin.</p>
+
+<ul>
+<li>Too many study resources</li>
+<li>No clear study plan</li>
+<li>Hard to find important topics</li>
+<li>No way to identify weak areas</li>
+<li>Lack of collaboration with friends</li>
+</ul>
+
+<p>StudySync solves this by organizing study materials, tests, and collaboration in one platform.</p>
+</section>
+
+<section id="features">
+<h2>Features</h2>
+
+<div class="cards">
+
+<div class="card">📅 Study Calendar</div>
+<div class="card">📝 Personalized Notes</div>
+<div class="card">📚 Previous Year Questions</div>
+<div class="card">❓ Ask Doubts</div>
+<div class="card">🧪 Mock Tests</div>
+<div class="card">📊 Performance Analysis</div>
+<div class="card">🎥 Video Call Group Study</div>
+
+</div>
+</section>
+
+<section id="resources">
+<h2>Study Resources</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Short Notes</h3>
+<p>Quick revision notes for important topics.</p>
+</div>
+
+<div class="card">
+<h3>PDF Materials</h3>
+<p>Download detailed subject PDFs.</p>
+</div>
+
+<div class="card">
+<h3>Important Topics</h3>
+<p>Focus on exam-relevant topics.</p>
+</div>
+
+<div class="card">
+<h3>Previous Year Papers</h3>
+<p>Practice with real exam questions.</p>
+</div>
+
+</div>
+</section>
+
+<section id="mock">
+<h2>Mock Test</h2>
+
+<div class="quiz-box">
+
+<select id="subject">
+<option>Math</option>
+<option>Science</option>
+<option>Computer</option>
+</select>
+
+<br>
+
+<button class="btn" onclick="startQuiz()">Start Quiz</button>
+
+<p id="quizResult"></p>
+
+</div>
+
+</section>
+
+<section id="performance">
+<h2>Performance Analysis</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Test Results</h3>
+<p>View your mock test scores.</p>
+</div>
+
+<div class="card">
+<h3>Weak Areas</h3>
+<p>Identify topics needing improvement.</p>
+</div>
+
+<div class="card">
+<h3>Improvement Suggestions</h3>
+<p>Get personalized recommendations.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="group">
+<h2>Group Study</h2>
+
+<p>Study together with friends through online video sessions.</p>
+
+<button class="btn">Start Group Study</button>
+
+</section>
+
+<section id="contact">
+
+<h2>Project Team</h2>
+
+<div class="cards">
+
+<div class="card">CS116 Naramsetti Hasini</div>
+<div class="card">CS117 Navatej B L</div>
+<div class="card">CS118 Neal Saraswat</div>
+<div class="card">CS119 Neev Singhvi</div>
+<div class="card">CS120 Niranjan Ramesh Bhat</div>
+
+</div>
+
+<p style="margin-top:20px"><b>Faculty Mentor:</b> Nandini S B</p>
+
+<h3 style="margin-top:30px">SDG 4: Quality Education</h3>
+<p>This project supports SDG 4 by providing accessible study materials and learning resources for students anytime and anywhere.</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 StudySync | Student Study Companion</p>
+
+</footer>
+
+<script>
+
+function startQuiz(){
+
+let score=Math.floor(Math.random()*10)+1;
+
+document.getElementById("quizResult").innerHTML=
+"Your Score: "+score+"/10";
+
+}
+
+</script>
+
+</body>
+</html>
